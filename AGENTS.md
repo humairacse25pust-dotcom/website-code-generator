@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- AssignTrack keeps accounts and assignments in the browser's localStorage (`src/lib/assigntrack/store.ts`), as the site it was rebuilt from does; there is no backend. Why: the source is a browser-only demo of a PHP/MySQL course project. Call the store only from effects or event handlers, never during server rendering.
+- App state (session, assignments, toasts, assignment modals) lives in `AssignTrackProvider` (`src/hooks/use-assigntrack.tsx`), mounted in `__root.tsx`. Why: every route shares it.
+- Screens are components in `src/components/assigntrack/`; route files only wire them to the provider. Signed-in pages wrap in `StudentPage`, pages guests may open in `DeliverablePage`.
+- The PHP/SQL course files shown in the app are data in `src/lib/assigntrack/source-pack.ts`, not runnable project code.

@@ -1,0 +1,10 @@
+[
+  {"capability": "code", "source": "https://gedrg4.ai.studio (published site, client bundle)", "outcome": "migrate", "status": "verified", "next_action": "Rebuild all screens in this project"},
+  {"capability": "schema", "source": "none (browser localStorage only)", "outcome": "preserve as browser storage", "status": "verified", "next_action": "Keep the same localStorage keys and record shapes"},
+  {"capability": "records", "source": "none (demo seed data generated in the browser)", "outcome": "recreate seed", "status": "verified", "next_action": "Seed demo student and 8 assignments on first visit"},
+  {"capability": "auth identities", "source": "browser-local accounts with salted SHA-256", "outcome": "preserve as in source", "status": "verified", "next_action": "Offer real accounts in Lovable Cloud if the user wants data shared across devices"},
+  {"capability": "uploaded file bytes", "source": "one sign-in background photo", "outcome": "migrate", "status": "done", "next_action": "none"},
+  {"capability": "external providers", "source": "Google Fonts only", "outcome": "preserve", "status": "verified", "next_action": "none"},
+  {"capability": "public endpoints, callbacks, webhooks, schedules, secrets", "source": "none detected", "outcome": "not applicable", "status": "done", "next_action": "none"},
+  {"capability": "verification", "source": "live site behaviour", "outcome": "verify", "status": "verified", "next_action": "none"}
+]
